@@ -5,7 +5,7 @@ Ask Claude about your code in [Venule](https://github.com/venule-editor/venule),
 ![A change that Claude proposes, below the file](assets/review.png)
 
 ```sh
-ven plugin add venule-editor/venule-ask
+ven plugin add venule-editor/venule-plugin-ask
 ```
 
 It runs [Claude Code](https://code.claude.com), which has to be installed. Sign in there once: run `claude` in a terminal and type `/login`. A Claude subscription and an API key from the Claude Console both work. This plugin never sees or stores either.
@@ -44,6 +44,6 @@ ask = "aq"                # Space a q; "" takes the shortcut away
 ## Work on it
 
 ```sh
-ven plugin add ~/code/venule-ask     # links your folder
-ven plugin test ~/code/venule-ask    # runs the tests, Claude is not asked
+ven plugin add ~/code/venule-plugin-ask     # links your folder
+ven plugin test ~/code/venule-plugin-ask    # runs the tests, Claude is not asked
 ```
