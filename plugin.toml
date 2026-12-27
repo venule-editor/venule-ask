@@ -1,0 +1,58 @@
+name = "venule-ask"
+version = "0.1.0"
+about = "Ask Claude about your code, and let it propose changes"
+api = 1
+
+# Claude Code, as you installed it. This plugin knows no key and no password.
+programs = ["claude"]
+
+# Claude is started in the nearest folder with one of these.
+root = [".git"]
+
+[[command]]
+title = "Ask Claude about this"
+run = "ask"
+name = "ask"
+menu = "aq"
+hint = "ask Claude"
+
+[[command]]
+title = "Ask Claude more about its answer"
+run = "ask_more"
+menu = "aQ"
+hint = "ask more"
+
+[[command]]
+title = "Let Claude propose a change"
+run = "change"
+name = "change"
+menu = "ae"
+hint = "change with Claude"
+
+[[command]]
+title = "Tell Claude what to do differently"
+run = "change_more"
+menu = "aE"
+hint = "do it differently"
+
+[[command]]
+title = "Stop Claude"
+run = "stop"
+menu = "ax"
+hint = "stop Claude"
+
+[[command]]
+title = "Show Claude's last answer"
+run = "show_answer"
+
+[[command]]
+title = "Show Claude's last proposal"
+run = "show_change"
+
+[[setting]]
+name = "model"
+default = "sonnet"
+
+[[setting]]
+name = "read_project"
+default = false
