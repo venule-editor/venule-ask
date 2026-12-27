@@ -1,11 +1,11 @@
 # venule-ask
 
-Ask Claude about your code in [Venule](https://github.com/chriha/venule), and let it propose changes that you accept or drop.
+Ask Claude about your code in [Venule](https://github.com/venule-editor/venule), and let it propose changes that you accept or drop.
 
 ![A change that Claude proposes, below the file](assets/review.png)
 
 ```sh
-ven plugin add chriha/venule-ask
+ven plugin add venule-editor/venule-ask
 ```
 
 It runs [Claude Code](https://code.claude.com), which has to be installed. Sign in there once: run `claude` in a terminal and type `/login`. A Claude subscription and an API key from the Claude Console both work. This plugin never sees or stores either.
